@@ -1,0 +1,14 @@
+ultralytics
+opencv-python
+torch
+torchvision
+timm
+scikit-learn
+mtcnn
+keras-facenet
+tensorflow
+numpy
+matplotlib
+tqdm
+PyYAML
+pandas
